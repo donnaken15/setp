@@ -1,0 +1,7 @@
+{
+  "name": "setp",
+  "module": "main.js",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "readline simplified"
+}
